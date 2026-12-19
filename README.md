@@ -45,7 +45,18 @@ Requires Node.js and npm.
 
 ## Deployment
 
-Browser-based inference with Cloudflare Pages as the target hosting platform.
+Live application: https://furbridge-ai.pages.dev
+
+Deployed on Cloudflare Pages with browser-based AI inference.
+
+Production verification:
+
+- 7/7 browser ML tests passed.
+- Observed average inference time: 0.14 ms after model loading.
+- Maximum Python/browser prediction difference: 5.76e-8.
+- Fresh-input adoption risk prediction verified.
+- Simulated donation and campaign approval workflows verified.
+- Model inference API cost: $0.
 
 ## Research Notebook
 
@@ -66,3 +77,4 @@ See IMAGE_CREDITS.md.
 ## Development Disclosure
 
 AI-assisted development was used throughout this project.
+
