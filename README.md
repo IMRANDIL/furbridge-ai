@@ -78,3 +78,13 @@ See IMAGE_CREDITS.md.
 
 AI-assisted development was used throughout this project.
 
+
+## Model Reproducibility
+
+Kaggle notebook Version 3 completed a full execution in 4 minutes 26 seconds.
+
+The reproduced feature schema and test fixtures were byte-identical to the deployed files.
+
+The two ONNX models produced identical predictions across 56 tested profiles, including age variations.
+
+Maximum observed prediction difference: 0.
